@@ -22,7 +22,7 @@ $(function () {
         $('.ListItem_title').css('color', '#EEF7F4');
         $('.details').css('background-color', '#EEF7F4');
         $('.details').css('color', '#1E3B32');
-        $('h5, .project_txt').css('color', '#EEF7F4');
+        $('.project_txt').css('color', '#EEF7F4');
         $('.header_card').css('color', '#EEF7F4');
         $('.icon_image').css('fill', '#EEF7F4');
         $('.chip_small, .chip ').css('color', '#38C395');
@@ -46,6 +46,12 @@ $(function () {
         $('.beycome').attr('src', 'images/clients/white/Logo%20Beycome.png');
         $('.etage').attr('src', 'images/clients/white/3E-LOGO-white.png');
         $('.logick').attr('src', 'images/clients/white/logo-logick-blanc.png');
+        $('.details_link').css('color', '#1E3B32');
+        $('.scope p').css('color', '#C7F8E8');
+        $('.case_text').css('color', '#949494');
+        $('.how_might p, .card_title').css('color', '#DFDFDF');
+        $('.card_decision').css('background-color', '#202020');
+        
     }
     function lightmodeon(){
         $('body').removeClass('blackbg');
@@ -63,7 +69,7 @@ $(function () {
         $('.tableLabel').css('color', '#464646');
         $('.smallcaps_Text').css('color', '#464646');
         $('.ListItem_title').css('color', '#464646');
-        $('h5, .project_txt').css('color', '#464646');
+        $('.project_txt').css('color', '#464646');
         $('.home_text').css('color', '#464646');
         $('.desktop-menu').css('color', '#464646');
         $('.chip_small, .chip ').css('color', '#244E40');
@@ -87,6 +93,11 @@ $(function () {
         $('.beycome').attr('src', 'images/clients/black/Logo%20Beycome.png');
         $('.etage').attr('src', 'images/clients/black/3E-LOGO-black.png');
         $('.logick').attr('src', 'images/clients/black/logo-logick-noir.png');
+        $('.details_link').css('color', '#EEF7F4');
+        $('.scope p').css('color', '#388169');
+        $('.case_text').css('color', '#262626');
+        $('.how_might p, .card_title').css('color', '#1E3B32');
+        $('.card_decision').css('background-color', '#EAEBEB');
     }
 
     let storage = window.sessionStorage;
@@ -306,5 +317,5 @@ gsap.from('.draw', {
   }
 })
 
-    toView(getH());
+  //  toView(getH());
 });

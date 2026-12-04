@@ -124,7 +124,7 @@ $(function () {
     /* ======================================= 
                 KEYDOWN 
     ========================================== */
-    var show = ['Hello', 'there', '!', '<br>', "I am", 'Cindy', 'Castano,', '<br>', 'an', "UI Designer", '&', "Graphic", "designer", 'based', 'in', 'Paris.', '<br>', 'Passionate', 'about', 'visual', "design", 'and', 'user', "experience,", '<br>', 'I', 'combine', 'creativity', "and", 'technical', 'expertise', 'to', 'bring', 'intuitive', 'and', 'aesthetic', 'interfaces', 'to', 'life.', '<br>', "Let's", 'get', 'in', 'touch', 'for', 'any', 'project', 'inquiries', '<br>', '>>', '<a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#104;&#101;&#108;&#108;&#111;&#64;&#102;&#114;&#101;&#97;&#107;&#105;&#116;&#116;&#121;&#46;&#102;&#114;" style="color:#5CF6C3">Just drop me a line</a>', '.'],
+    var show = ['Hello', 'world', '!', '<br>', "I am", 'Cindy', 'Castano,', '<br>', 'a', "UI Designer", '&', "Graphic", "designer", 'based', 'in', 'Paris.', '<br>', 'Passionate', 'about', 'visual', "design", 'and', 'user', "experience,", '<br>', 'I', 'combine', 'creativity', "and", 'technical', 'expertise', 'to', 'bring', 'intuitive', 'and', 'aesthetic', 'interfaces', 'to', 'life.', '<br>', 'I love', 'solving', 'problems', 'and finding', 'creative', 'answers', 'that make', 'sense', '<br>', "Got", 'a', 'project', 'in', 'mind?', '<br>', '>>', '<a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#104;&#101;&#108;&#108;&#111;&#64;&#102;&#114;&#101;&#97;&#107;&#105;&#116;&#116;&#121;&#46;&#102;&#114;" style="color:#5CF6C3">Just drop me a line</a>', '.'],
         i = 0,
         updateHey = function () {
             if (i < show.length) {
@@ -183,6 +183,7 @@ $(function () {
         $('.beycome').attr('src', 'images/clients/white/Logo%20Beycome.png');
         $('.etage').attr('src', 'images/clients/white/3E-LOGO-white.png');
         $('.logick').attr('src', 'images/clients/white/logo-logick-blanc.png');
+        $('.cta').css('color', '#5CF6C3');
     }
     function lightmodeon(){
         $('body').removeClass('blackbg');
@@ -200,6 +201,7 @@ $(function () {
         $('.desktop-menu').css('color', '#464646');
         $('.chip_small, .chip ').css('color', '#244E40');
         $('a').css('color', '#464646');
+        $('.details a').css('color', '#1E3B32');
         $('.focus').css('color', '#38C395');
         $('.text_about').css('color', '#464646');
         $('.highlight').css('color', '#388169');
@@ -215,6 +217,7 @@ $(function () {
         $('.beycome').attr('src', 'images/clients/black/Logo%20Beycome.png');
         $('.etage').attr('src', 'images/clients/black/3E-LOGO-black.png');
         $('.logick').attr('src', 'images/clients/black/logo-logick-noir.png');
+        $('.cta').css('color', '#388169');
     }
 
     let storage = window.sessionStorage;
